@@ -11,3 +11,4 @@ chroma_vector_db/
 bm25_store/
 .env
 .vscode/
+.agents

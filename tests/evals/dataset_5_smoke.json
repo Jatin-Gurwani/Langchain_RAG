@@ -1,0 +1,107 @@
+[
+  {
+    "input": "Approximately how many words do 100 tokens correspond to for GPT-4?",
+    "expected_output": "About 75 words; an average GPT-4 token is roughly three-quarters of a word.",
+    "context": null,
+    "additional_metadata": {
+      "id": "Q001",
+      "difficulty": "easy",
+      "question_type": "factoid",
+      "chapter": "1",
+      "section": "From Language Models to LLMs",
+      "expected_source_pages": [
+        3
+      ],
+      "must_include": [
+        "75"
+      ],
+      "answerable": true
+    }
+  },
+  {
+    "input": "What three factors does the book say created ideal conditions for the rapid growth of AI engineering?",
+    "expected_output": "(1) General-purpose AI capabilities, (2) increased AI investments, and (3) a low entrance barrier to building AI applications.",
+    "context": null,
+    "additional_metadata": {
+      "id": "Q004",
+      "difficulty": "easy",
+      "question_type": "list",
+      "chapter": "1",
+      "section": "From Foundation Models to AI Engineering",
+      "expected_source_pages": [
+        12,
+        13,
+        14
+      ],
+      "must_include": [
+        "general-purpose",
+        "investment",
+        "barrier"
+      ],
+      "answerable": true
+    }
+  },
+  {
+    "input": "What are the two steps of transformer-based language model inference, and which one is parallelizable?",
+    "expected_output": "Prefill and decode. Prefill processes the input tokens in parallel and builds the key and value vectors; decode generates one output token at a time, sequentially.",
+    "context": null,
+    "additional_metadata": {
+      "id": "Q009",
+      "difficulty": "medium",
+      "question_type": "concept",
+      "chapter": "2",
+      "section": "Transformer architecture",
+      "expected_source_pages": [
+        60
+      ],
+      "must_include": [
+        "prefill",
+        "decode",
+        "parallel"
+      ],
+      "answerable": true
+    }
+  },
+  {
+    "input": "In the book's TF-IDF example, what is the IDF of a term if 10 documents exist and 5 of them contain the term?",
+    "expected_output": "10 / 5 = 2 using the simplified description (the formal definition applies a log: IDF(t) = log(N / C(t))). The higher a term's IDF, the more important it is.",
+    "context": null,
+    "additional_metadata": {
+      "id": "Q036",
+      "difficulty": "medium",
+      "question_type": "numeric",
+      "chapter": "6",
+      "section": "Term-based retrieval",
+      "expected_source_pages": [
+        259
+      ],
+      "must_include": [
+        "2",
+        "IDF"
+      ],
+      "answerable": true
+    }
+  },
+  {
+    "input": "What were Gemini Ultra's MMLU scores under CoT@32 and under 5-shot prompting, and why was Google's comparison with ChatGPT misleading?",
+    "expected_output": "90.04% with CoT@32 versus 83.7% with 5-shot. Gemini was shown 32 examples while ChatGPT was shown only 5; when both were shown five examples, ChatGPT performed better.",
+    "context": null,
+    "additional_metadata": {
+      "id": "Q006",
+      "difficulty": "hard",
+      "question_type": "numeric",
+      "chapter": "1",
+      "section": "Application development: Evaluation and prompt engineering",
+      "expected_source_pages": [
+        44,
+        45
+      ],
+      "must_include": [
+        "90.04",
+        "83.7",
+        "32"
+      ],
+      "answerable": true
+    }
+  }
+]

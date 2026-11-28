@@ -1,0 +1,316 @@
+[
+  {
+    "input": "How is the pass@k metric computed?",
+    "expected_output": "For each problem, k code samples are generated; a problem is solved if any sample passes all of its test cases. pass@k is the fraction of problems solved (e.g., 5 of 10 solved at k=3 gives pass@3 = 50%).",
+    "context": null,
+    "additional_metadata": {
+      "id": "Q019",
+      "difficulty": "easy",
+      "question_type": "concept",
+      "chapter": "3",
+      "section": "Functional Correctness",
+      "expected_source_pages": [
+        127
+      ],
+      "must_include": [
+        "k",
+        "any",
+        "fraction"
+      ],
+      "answerable": true
+    }
+  },
+  {
+    "input": "What are the three main types of prompt attacks the book says to defend against?",
+    "expected_output": "Prompt extraction, jailbreaking and prompt injection, and information extraction.",
+    "context": null,
+    "additional_metadata": {
+      "id": "Q033",
+      "difficulty": "easy",
+      "question_type": "list",
+      "chapter": "5",
+      "section": "Defensive Prompt Engineering",
+      "expected_source_pages": [
+        235
+      ],
+      "must_include": [
+        "prompt extraction",
+        "jailbreaking",
+        "information extraction"
+      ],
+      "answerable": true
+    }
+  },
+  {
+    "input": "What are the three main memory mechanisms of an AI model described in the book?",
+    "expected_output": "Internal knowledge (the model's weights), short-term memory (the context), and long-term memory (external data sources accessed through retrieval).",
+    "context": null,
+    "additional_metadata": {
+      "id": "Q041",
+      "difficulty": "easy",
+      "question_type": "list",
+      "chapter": "6",
+      "section": "Memory",
+      "expected_source_pages": [
+        301
+      ],
+      "must_include": [
+        "internal knowledge",
+        "short-term",
+        "long-term"
+      ],
+      "answerable": true
+    }
+  },
+  {
+    "input": "Which three DevOps-derived metrics assess the quality of a system's observability?",
+    "expected_output": "MTTD (mean time to detection), MTTR (mean time to response), and CFR (change failure rate).",
+    "context": null,
+    "additional_metadata": {
+      "id": "Q064",
+      "difficulty": "easy",
+      "question_type": "list",
+      "chapter": "10",
+      "section": "Monitoring and Observability",
+      "expected_source_pages": [
+        466
+      ],
+      "must_include": [
+        "MTTD",
+        "MTTR",
+        "CFR"
+      ],
+      "answerable": true
+    }
+  },
+  {
+    "input": "If labeling one image costs 5 cents, what would it cost to label the million images of ImageNet, and what would labeling cost for 1 million categories?",
+    "expected_output": "$50,000 for a million images; the labeling cost alone would rise to $50 million when scaling to 1 million categories.",
+    "context": null,
+    "additional_metadata": {
+      "id": "Q003",
+      "difficulty": "medium",
+      "question_type": "numeric",
+      "chapter": "1",
+      "section": "Self-supervision",
+      "expected_source_pages": [
+        7
+      ],
+      "must_include": [
+        "50,000",
+        "50 million"
+      ],
+      "answerable": true
+    }
+  },
+  {
+    "input": "What is the difference between local and global factual consistency?",
+    "expected_output": "Local factual consistency evaluates an output against a provided context (consistent if the context supports it). Global factual consistency evaluates the output against open knowledge.",
+    "context": null,
+    "additional_metadata": {
+      "id": "Q024",
+      "difficulty": "medium",
+      "question_type": "concept",
+      "chapter": "4",
+      "section": "Generation Capability: Factual consistency",
+      "expected_source_pages": [
+        165
+      ],
+      "must_include": [
+        "local",
+        "global",
+        "context",
+        "open knowledge"
+      ],
+      "answerable": true
+    }
+  },
+  {
+    "input": "What does the needle-in-a-haystack test show about where in a prompt models best use information?",
+    "expected_output": "Models are much better at finding and using information placed at the beginning and end of a prompt than in the middle.",
+    "context": null,
+    "additional_metadata": {
+      "id": "Q031",
+      "difficulty": "medium",
+      "question_type": "concept",
+      "chapter": "5",
+      "section": "Context Length and Context Efficiency",
+      "expected_source_pages": [
+        218,
+        219
+      ],
+      "must_include": [
+        "beginning",
+        "end",
+        "middle"
+      ],
+      "answerable": true
+    }
+  },
+  {
+    "input": "How does LoRA modify a weight matrix, and why does it add no inference latency?",
+    "expected_output": "LoRA decomposes the update into two smaller matrices A (n x r) and B (r x m) and uses W' = W + (alpha / r) WAB, training only A and B while W stays frozen. Because the product can be merged back into the original weights, no extra computation is needed during inference.",
+    "context": null,
+    "additional_metadata": {
+      "id": "Q045",
+      "difficulty": "medium",
+      "question_type": "concept",
+      "chapter": "7",
+      "section": "LoRA",
+      "expected_source_pages": [
+        339
+      ],
+      "must_include": [
+        "A",
+        "B",
+        "rank",
+        "merge"
+      ],
+      "answerable": true
+    }
+  },
+  {
+    "input": "Compare term-based and embedding-based retrieval in speed, performance, and cost, and describe how they can be combined.",
+    "expected_output": "Term-based retrieval (e.g., BM25, Elasticsearch) is much faster and cheaper and works well out of the box but is hard to improve and ignores semantics. Embedding-based retrieval is slower and costlier (embedding generation, vector storage and search) but can outperform term-based retrieval after finetuning and handles natural queries. They can be combined as hybrid search: sequentially (a cheap term-based retriever fetches candidates, then a more precise mechanism reranks) or in parallel as an ensemble merged with reciprocal rank fusion.",
+    "context": null,
+    "additional_metadata": {
+      "id": "Q071",
+      "difficulty": "medium",
+      "question_type": "multi_hop",
+      "chapter": "6",
+      "section": "Retrieval Algorithms; Comparing and combining retrieval algorithms",
+      "expected_source_pages": [
+        258,
+        259,
+        260,
+        264,
+        265,
+        266,
+        267
+      ],
+      "must_include": [
+        "BM25",
+        "embedding",
+        "hybrid",
+        "rerank"
+      ],
+      "answerable": true
+    }
+  },
+  {
+    "input": "What context window length does the book say GPT-5 supports?",
+    "expected_output": "Not answerable from the document. The book does not discuss GPT-5, so the system should say the information is not in the provided context.",
+    "context": null,
+    "additional_metadata": {
+      "id": "Q074",
+      "difficulty": "medium",
+      "question_type": "unanswerable",
+      "chapter": "-",
+      "section": "Not covered",
+      "expected_source_pages": [],
+      "must_include": [],
+      "answerable": false
+    }
+  },
+  {
+    "input": "What performance benefit did OpenAI's verifiers give, and what happened when the number of sampled outputs grew beyond 400?",
+    "expected_output": "Using a verifier gave about the same boost as a 30x larger model (a 100M-parameter model with a verifier performed on par with a 3B model without one). Performance improved with more samples only up to about 400 outputs and then decreased, hypothesized to be because adversarial outputs can fool the verifier.",
+    "context": null,
+    "additional_metadata": {
+      "id": "Q014",
+      "difficulty": "hard",
+      "question_type": "numeric",
+      "chapter": "2",
+      "section": "Test Time Compute",
+      "expected_source_pages": [
+        97,
+        98
+      ],
+      "must_include": [
+        "30",
+        "400"
+      ],
+      "answerable": true
+    }
+  },
+  {
+    "input": "What does reciprocal rank fusion (RRF) do, what is a typical value of its constant k, and what is the formula?",
+    "expected_output": "RRF merges rankings from multiple retrievers. Each document's score is the sum over retrievers of 1 / (k + rank_i(D)); a typical k is 60, which avoids division by zero and controls the influence of lower-ranked documents.",
+    "context": null,
+    "additional_metadata": {
+      "id": "Q039",
+      "difficulty": "hard",
+      "question_type": "numeric",
+      "chapter": "6",
+      "section": "Combining retrieval algorithms",
+      "expected_source_pages": [
+        267
+      ],
+      "must_include": [
+        "60",
+        "1",
+        "rank"
+      ],
+      "answerable": true
+    }
+  },
+  {
+    "input": "A 7B-parameter model in FP16 generates 100 tokens/s on an A100-80GB with 2 TB/s memory bandwidth. What is the MBU?",
+    "expected_output": "Bandwidth used = 7B x 2 bytes x 100 tokens/s = 700 GB/s; MBU = 700 GB/s / 2 TB/s = 70%.",
+    "context": null,
+    "additional_metadata": {
+      "id": "Q058",
+      "difficulty": "hard",
+      "question_type": "numeric",
+      "chapter": "9",
+      "section": "Utilization, MFU, and MBU",
+      "expected_source_pages": [
+        417
+      ],
+      "must_include": [
+        "700",
+        "70"
+      ],
+      "answerable": true
+    }
+  },
+  {
+    "input": "Why is the decode step memory bandwidth-bound, and how does speculative decoding take advantage of that?",
+    "expected_output": "Decoding generates one token at a time and must load large weight matrices from memory for each step, so it is limited by memory bandwidth and leaves compute (FLOPs) idle. Speculative decoding uses these idle FLOPs to verify several draft tokens in parallel, turning decoding's computation profile into that of prefilling, so one target-model pass can yield multiple tokens.",
+    "context": null,
+    "additional_metadata": {
+      "id": "Q066",
+      "difficulty": "hard",
+      "question_type": "multi_hop",
+      "chapter": "2, 9",
+      "section": "Transformer architecture; Computational bottlenecks; Speculative decoding",
+      "expected_source_pages": [
+        60,
+        409,
+        429
+      ],
+      "must_include": [
+        "bandwidth",
+        "idle",
+        "verify",
+        "parallel"
+      ],
+      "answerable": true
+    }
+  },
+  {
+    "input": "What Python commands does the book give to install and configure Ragas for RAG evaluation?",
+    "expected_output": "Not answerable from the document. The book states it is not a tutorial and does not provide installation or configuration steps for Ragas.",
+    "context": null,
+    "additional_metadata": {
+      "id": "Q076",
+      "difficulty": "hard",
+      "question_type": "unanswerable",
+      "chapter": "-",
+      "section": "Not covered",
+      "expected_source_pages": [],
+      "must_include": [],
+      "answerable": false
+    }
+  }
+]
